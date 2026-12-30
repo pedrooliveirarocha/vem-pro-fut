@@ -1,6 +1,6 @@
 ﻿// Cole aqui os links diretos oficiais dos arquivos publicados.
-const DOWNLOAD_ANDROID_URL = "https://github.com";
-const DOWNLOAD_WINDOWS_URL = "https://github.com";
+const DOWNLOAD_ANDROID_URL = "https://github.com/pedrooliveirarocha/vem-pro-fut/releases/download/v1.0.0/VemProFut-Android.apk";
+const DOWNLOAD_WINDOWS_URL = "https://github.com/pedrooliveirarocha/vem-pro-fut/releases/download/v1.0.0/VemProFut.-.Windows.zip";
 
 function directDownload(value) {
   try {
